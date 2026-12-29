@@ -1,5 +1,8 @@
 # Akrata-icons
-This icon theme is still being actively maintained; I simply decided to change its name. The new repository is https://github.com/Akr4ta/neon-icon-theme.
+
+> [!WARNING]
+> This icon theme is still being actively maintained; I simply decided to change its name. The new repository is https://github.com/Akr4ta/neon-icon-theme.
+
 
 ### Standard version
 <img src="https://github.com/Akr4ta/akrata-icon-theme/blob/main/image_akrata.png" alt="e.g image">
